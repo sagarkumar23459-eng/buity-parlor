@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | Lumina Beauty Lounge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span><span>Lumina Beauty Lounge</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-cta active">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="booking-layout">
+      <div class="booking-copy reveal">
+        <p class="eyebrow">Appointment</p>
+        <h1>Book your premium salon slot</h1>
+        <p>Form submit karne par WhatsApp-ready message generate hoga. Real website mein isse backend, email ya payment gateway se connect kar sakte hain.</p>
+      </div>
+      <form class="booking-form reveal" id="bookingForm">
+        <label>Full Name<input required type="text" placeholder="Your name"></label>
+        <label>Phone Number<input required type="tel" placeholder="+91 99999 99999"></label>
+        <label>Service
+          <select required>
+            <option value="">Select service</option>
+            <option>Bridal Makeup</option>
+            <option>Party Makeup</option>
+            <option>Luxury Facial</option>
+            <option>Hair Spa</option>
+            <option>Nail Art</option>
+          </select>
+        </label>
+        <div class="form-row">
+          <label>Date<input required type="date"></label>
+          <label>Time<input required type="time"></label>
+        </div>
+        <label>Notes<textarea rows="4" placeholder="Occasion, skin concern, preferred artist..."></textarea></label>
+        <button class="btn primary" type="submit">Create WhatsApp Request</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><h3>Lumina Beauty Lounge</h3><p>Premium beauty, bridal and grooming studio.</p></div>
+    <div class="footer-links"><a href="tel:+919999999999">Call</a><a href="https://wa.me/919999999999">WhatsApp</a><a href="booking.html">Book</a></div>
+  </footer>
+  <div class="mobile-actions"><a href="tel:+919999999999">Call</a><a href="https://wa.me/919999999999">WhatsApp</a><a href="booking.html">Book</a></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
